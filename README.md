@@ -1,5 +1,7 @@
 # arXiv Paper Template
 
+[![Latest build](https://img.shields.io/badge/PDF-latest-orange.svg?style=flat)](../pdflatex/paper.pdf)
+
 A ready-to-fork LaTeX template for academic papers with automatic PDF compilation via GitHub Actions.
 
 ## Features

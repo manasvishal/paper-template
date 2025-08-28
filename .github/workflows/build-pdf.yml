@@ -53,7 +53,8 @@ jobs:
           git checkout --orphan pdflatex
           # Remove all tracked files from the index (this doesn't remove untracked files)
           git rm -rf --cached .
-          git add paper.pdf
+          # Force add the PDF file (it may be in .gitignore)
+          git add -f paper.pdf
           git commit -m "Built PDF"
 
       # 6. Push the orphan branch to GitHub
