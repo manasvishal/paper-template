@@ -1,0 +1,220 @@
+% !TeX document-id = {501c8b17-f565-4730-a84d-bf8f06e97687}
+% This voodoo is needed for arXiv scripts and must appear within the first 4 lines
+\pdfoutput=1
+
+% Document class options:
+% For RevTeX (physics journals): uncomment the following line if revtex4-1 is installed
+\documentclass[aps,prd,amsmath,floats,floatfix,twocolumn,superscriptaddress,nofootinbib,showpacs,longbibliography]{revtex4-1}
+
+% For general use (more universally available):
+% \documentclass[12pt,twocolumn]{article}
+
+% Alternative single column layout:
+% \documentclass[12pt]{article}
+
+% voodoo line added because too lazy to keep doing bibtex nonsense onTexShop
+
+% UTF8 always
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{mathrsfs}
+\usepackage{amsthm}
+\usepackage{verbatim}
+\usepackage{makecell}
+
+\usepackage[dvipsnames, usenames]{xcolor}
+\definecolor{linkcolor}{rgb}{0.0,0.3,0.5}
+\usepackage[hypertexnames=false, unicode, colorlinks=true, linkcolor=linkcolor,
+citecolor=linkcolor, filecolor=linkcolor,urlcolor=linkcolor,
+pdfusetitle]{hyperref}
+
+%\usepackage[colorlinks, pdfborder={0 0 0}, plainpages=false]{hyperref}
+\usepackage[all]{hypcap}
+\usepackage{graphicx}
+\usepackage{xspace}
+\usepackage{braket}
+%\usepackage[usenames,dvipsnames]{color}
+\usepackage{amssymb}
+\usepackage[normalem]{ulem} %for \sout
+\usepackage{bm} % boldmath
+
+\usepackage{array}
+\usepackage{multirow}
+% Better spacing
+\usepackage{microtype}
+
+% write dummy paragraph
+\usepackage{lipsum}  
+
+\usepackage{blindtext}
+\usepackage{mathrsfs}
+\usepackage{orcidlink}
+%
+\graphicspath{%
+  {figures/}%
+  % More directories are added in braces, without commas between
+}
+
+
+
+\DeclareMathAlphabet{\mathpzc}{OT1}{pzc}{m}{it}
+
+% Macros for text changes
+\newcommand{\red}{}
+%\newcommand{\red}{\textcolor{red}}
+%\newcommand{\scott}[1]{\textcolor{blue}{#1}}
+%\newcommand{\manas}[1]{\textcolor{red}{#1}}
+%\newcommand{\gaurav}[1]{\textcolor{green}{#1}}
+
+%\newcommand{\Note}[1]{\textcolor{blue}{\textbf{[#1]}}}
+\newcommand{\h}{\mathpzc{h}}
+\newcommand{\hlm}{\mathpzc{h}_{\ell m}}
+\newcommand{\chieff}{\chi_{\mathrm{eff}}}
+\newcommand{\chiPN}{\chi_{\mathrm{PN}}}
+\newcommand{\Li}{\mathcal{L}}
+\newcommand{\Z}{\mathcal{Z}}
+\newcommand{\bchi}{\bm{\chi}}
+\newcommand{\blambda}{\bm{\lambda}}
+\newcommand{\bLambda}{\bm{\Lambda}}
+\newcommand{\btheta}{\bm{\theta}}
+\newcommand{\bv}{\bm{v}}
+\newcommand{\bL}{\bm{L}}
+\newcommand{\trefmHundredM}{t_{\mathrm{ref}}/M\!=\!-100}
+\newcommand{\frefTwentyHz}{f_{\mathrm{ref}}\!=\!20 \, \mathrm{Hz}}
+\newcommand{\vesc}{v^{\mathrm{max}}_{\mathrm{esc}}}
+\newcommand{\vLower}{$v_f \gtrsim 698$ km/s\xspace}
+\newcommand{\vRange}{$v_f \sim 1542^{+747}_{-1098}$ km/s\xspace}
+\newcommand{\vRangeBare}{$\roughly 1542^{+747}_{-1098}$ km/s\xspace}
+\newcommand{\KLDiv}{4.3\xspace}
+\newcommand\maybeleq{\stackrel{?}{\leq}}
+
+% -------------------------------------------------------------------------- %%
+\usepackage{mathtools}
+\def\scri{\mathscr{I^+}}
+\def\H{\mathscr{H^+}}
+
+\newcommand{\half}{\frac{1}{2}}
+
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lmm}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defi}{Definition}[section]
+\newtheorem{property}{Property}[section]
+\newtheorem{rem}{Remark}[section]
+\newtheorem{example}[rem]{Example}
+%% -------------------------------------------------------------------------- %%
+
+
+% Define your affiliations here
+\newcommand{\AffiliationOne}{\affiliation{Department of [Your Department], [Your University], [City, State ZIP], [Country]}}
+\newcommand{\AffiliationTwo}{\affiliation{[Second Affiliation if needed]}}
+% Add more affiliations as needed
+
+
+\newcommand{\TITLE}{Your Paper Title Here}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\title{\TITLE}
+
+% Add your authors here
+% Example with ORCID (remove \orcidlink{} if not needed):
+% \author{First Author\,\orcidlink{0000-0000-0000-0000}} \email{first@university.edu} \AffiliationOne
+% \author{Second Author} \AffiliationTwo
+
+% PLACEHOLDER AUTHORS - REPLACE WITH YOUR AUTHORS
+\author{First Author} \email{first.author@university.edu} \AffiliationOne
+\author{Second Author} \AffiliationTwo
+\date{\today}
+
+%==========================================================================
+\begin{abstract}
+  This is your abstract. Provide a concise summary of your work, including the problem you're addressing, your approach, key findings, and implications. Keep it under 300 words for most journals. Replace this placeholder text with your actual abstract.
+\end{abstract}
+
+\maketitle
+
+
+%==========================================================================
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+\label{sec:introduction}
+
+This is your introduction section. Start with broad context and motivation for your work, then narrow down to the specific problem you're addressing. 
+
+\lipsum[1-2] % Remove this and add your actual introduction content
+
+\subsection{Background and Motivation}
+Provide relevant background information and explain why this work is important.
+
+\subsection{Contributions}
+Clearly state your main contributions:
+\begin{itemize}
+    \item First major contribution
+    \item Second major contribution  
+    \item Third major contribution
+\end{itemize}
+
+\subsection{Paper Organization}
+Briefly describe the structure of your paper.
+
+
+
+ 
+
+\section{Methodology}
+\label{sec:methodology}
+
+Describe your approach and methods here. This section should provide enough detail for others to reproduce your work.
+
+\lipsum[3-4] % Remove this and add your actual methodology
+
+\subsection{Problem Formulation}
+Formulate the problem you're solving mathematically.
+
+\subsection{Proposed Approach}
+Describe your solution approach in detail.
+
+
+
+
+\section{Results}
+\label{sec:results}
+
+Present your main results here. Use figures, tables, and equations as needed to support your findings.
+
+\lipsum[5-6] % Remove this and add your actual results
+
+\subsection{Main Findings}
+Describe your key findings with appropriate visual aids.
+
+\begin{figure}[htbp]
+    \centering
+    % \includegraphics[width=0.5\textwidth]{figures/your_figure.pdf}
+    \caption{Replace with your figure caption. This is a placeholder for your actual figure.}
+    \label{fig:example}
+\end{figure}
+
+\subsection{Analysis and Discussion}
+Analyze and interpret your results here.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Summarize your main contributions and findings. Discuss the implications of your work and potential future directions.
+
+\lipsum[7] % Remove this and add your actual conclusion
+
+\subsection{Future Work}
+Describe potential extensions or future research directions.
+
+\section*{Acknowledgments}
+Thank your collaborators, funding agencies, and institutions that supported this work.
+
+\bibliography{References}
+
+\end{document}
