@@ -8,6 +8,11 @@ on:
     branches:
       - main         # Trigger on pull requests to main
 
+# Add permissions for the workflow
+permissions:
+  contents: write    # Allow writing to repository
+  actions: read      # Allow reading workflow information
+
 jobs:
   build-pdf:
     runs-on: ubuntu-latest
@@ -59,8 +64,7 @@ jobs:
 
       # 6. Push the orphan branch to GitHub
       - name: Push orphan branch
-        uses: ad-m/github-push-action@master
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: pdflatex
-          force: true
+        run: |
+          # Push using git directly with proper authentication
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+          git push origin pdflatex --force
